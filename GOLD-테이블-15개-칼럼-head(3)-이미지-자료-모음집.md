@@ -30,7 +30,7 @@
 <br>
 <br>
 
-<img width="1437" height="291" alt="image" src="https://github.com/user-attachments/assets/fa2e32ac-5d3f-41a3-a24f-9e4a4ae36f97" />
+<img width="1393" height="323" alt="image" src="https://github.com/user-attachments/assets/3629c3a2-a0ff-4f45-b7d9-c37ab9afc6ae" />
 
 
 
