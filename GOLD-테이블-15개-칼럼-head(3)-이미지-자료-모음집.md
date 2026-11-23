@@ -110,7 +110,7 @@
 
 
 
-<img width="1439" height="340" alt="image" src="https://github.com/user-attachments/assets/bb505c56-a561-48d7-8201-bc2aab4b971f" />
+<img width="1408" height="246" alt="image" src="https://github.com/user-attachments/assets/a98d607b-7eb9-4b00-93be-dc595d6d683f" />
 
 
 
